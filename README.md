@@ -1,25 +1,34 @@
-<img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="ilustração de um computador" min-width="400px" max-width="400px" width="400px" align="right">
+# Gustavo Ventura da Silva
 
-<p align="left"> 
-  
-Olá, meu nome é Gustavo Ventura da Silva. Atualmente, estou cursando Análise em Desenvolvimento de Sistemas na <strong>FMP</strong>.
-</p>
+### Software Engineer · AI & Cloud
 
-<p align="left">
-Linguagens: HTML, CSS, Java Script, Java, Goolang
-</p>
+COO at MXM with a background in full stack development. I build digital products end to end and bring generative AI into real business operations: AI agents, API integrations and automation on top of TypeScript, Node.js, React and the cloud.
 
-<p align="left">
-Ferramentas: React, Next, Spring Boot, AWS WSO2 e MySQL
-</p>
+Before that: software engineer at MXM and software engineering intern at Intelbras, working on enterprise-scale applications.
 
-<p align="left">
-  <a href="mailto:gustavo.ventura.work@gmail.com" title="Gmail">
-  <img src="https://img.shields.io/badge/-Gmail-FF0000?style=flat-square&labelColor=FF0000&logo=gmail&logoColor=white&link=LINK-DO-SEU-GMAIL" alt="Gmail"/></a>
+## Stack
 
-  <a href="https://www.linkedin.com/in/gustavoventuradasilva/" title="LinkedIn">
-  <img src="https://img.shields.io/badge/-Linkedin-0e76a8?style=flat-square&logo=Linkedin&logoColor=white&link=LINK-DO-SEU-LINKEDIN" alt="LinkedIn"/></a>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![LLMs & AI Agents](https://img.shields.io/badge/LLMs_&_AI_Agents-191919?style=flat-square&logo=anthropic&logoColor=white)
 
-  <a href="https://wa.me/48998366126" target="_blank" title="WhatsApp">
-  <img src="https://img.shields.io/badge/-WhatsApp-25d366?style=flat-square&labelColor=25d366&logo=whatsapp&logoColor=white&link=API-DO-SEU-WHATSAPP" alt="WhatsApp"/></a>
-</p>
+## Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [buddi](https://github.com/guttovms/buddi) | SaaS for service businesses to build, share and get quotes approved, with PIX checkout for a Pro plan | Next.js 16, React 19, Supabase, Tailwind, Vitest |
+| [indicadores_api](https://github.com/guttovms/indicadores_api) · [client](https://github.com/guttovms/indicadores_frontend) | REST API and web client for economic indicators, with Brazil's Selic rate from the Central Bank API | Django REST Framework, JavaScript |
+| [Invite Ranking](https://github.com/guttovms/NWL-React--Invite-Ranking) | Event sign-up with personal invite links and a referral leaderboard | Next.js 15, React Hook Form, Zod, Orval |
+
+## Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavoventurasilva)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:gustavo.venturamiranda493@gmail.com)
