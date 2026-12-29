@@ -24,7 +24,9 @@ Before that: software engineer at MXM and software engineering intern at Intelbr
 
 | Project | What it is | Stack |
 |---|---|---|
-| [buddi](https://github.com/guttovms/buddi) | SaaS for service businesses to build, share and get quotes approved, with PIX checkout for a Pro plan | Next.js 16, React 19, Supabase, Tailwind, Vitest |
+| [ditou](https://github.com/guttovms/ditou) | Turns what a tradesperson says into a quote that the customer approves by link. Claude finds the services, code checks them | Python, FastAPI, PostgreSQL, Claude |
+| [contesta](https://github.com/guttovms/contesta) | Answers "product not received" card disputes. Claude writes the defense, code checks every sentence against the evidence, and a person approves it | TypeScript, Next.js 16, SQLite, Stripe, Claude |
+| [confirmou](https://github.com/guttovms/confirmou) | Confirms cash-on-delivery orders before they ship | Java 25, Spring Boot 4, PostgreSQL, Thymeleaf |
 | [indicadores_api](https://github.com/guttovms/indicadores_api) · [client](https://github.com/guttovms/indicadores_frontend) | REST API and web client for economic indicators, with Brazil's Selic rate from the Central Bank API | Django REST Framework, JavaScript |
 | [Invite Ranking](https://github.com/guttovms/NWL-React--Invite-Ranking) | Event sign-up with personal invite links and a referral leaderboard | Next.js 15, React Hook Form, Zod, Orval |
 
